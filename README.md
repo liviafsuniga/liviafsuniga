@@ -14,25 +14,42 @@
 
 <br/>
 
-
+## 🌸 Tecnologias & Ferramentas
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Java-ffb6c1?style=for-the-badge&logo=openjdk&logoColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Spring%20Boot-ffd6e0?style=for-the-badge&logo=springboot&logoColor=1a1a2e" />
-<img src="https://img.shields.io/badge/REST%20API-ffb6c1?style=for-the-badge&logo=fastapi&logoColor=1a1a2e" />
-<img src="https://img.shields.io/badge/OOP-ffd6e0?style=for-the-badge&logo=java&logoColor=1a1a2e" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" title="Java"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="48" height="48" title="Spring Boot"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" title="MySQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" title="SQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" title="Git"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="48" height="48" title="GitHub"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="48" height="48" title="IntelliJ IDEA"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" title="VS Code"/>
 
-<br/><br/>
+</div>
 
-<img src="https://img.shields.io/badge/MySQL-ffb6c1?style=for-the-badge&logo=mysql&logoColor=1a1a2e" />
-<img src="https://img.shields.io/badge/SQL-ffd6e0?style=for-the-badge&logo=postgresql&logoColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Git-ffb6c1?style=for-the-badge&logo=git&logoColor=1a1a2e" />
-<img src="https://img.shields.io/badge/GitHub-ffd6e0?style=for-the-badge&logo=github&logoColor=1a1a2e" />
+<br/>
 
-<br/><br/>
+### Labels
 
-<img src="https://img.shields.io/badge/Backend%20Development-ffb6c1?style=for-the-badge&logo=server&logoColor=1a1a2e" />
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ffb6c1?style=for-the-badge&logo=openjdk&logoColor=1a1a2e)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-ffd6e0?style=for-the-badge&logo=springboot&logoColor=1a1a2e)
+![REST API](https://img.shields.io/badge/REST%20API-ffb6c1?style=for-the-badge&logo=fastapi&logoColor=1a1a2e)
+![OOP](https://img.shields.io/badge/OOP-ffd6e0?style=for-the-badge&logo=java&logoColor=1a1a2e)
+![MySQL](https://img.shields.io/badge/MySQL-ffb6c1?style=for-the-badge&logo=mysql&logoColor=1a1a2e)
+![SQL](https://img.shields.io/badge/SQL-ffd6e0?style=for-the-badge&logo=postgresql&logoColor=1a1a2e)
+![Git](https://img.shields.io/badge/Git-ffb6c1?style=for-the-badge&logo=git&logoColor=1a1a2e)
+![GitHub](https://img.shields.io/badge/GitHub-ffd6e0?style=for-the-badge&logo=github&logoColor=1a1a2e)
 
 </div>
 
@@ -40,10 +57,11 @@
 
 ---
 
+##  GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=liviasuniga&show_icons=true&theme=transparent&title_color=ffb6c1&text_color=ffd6e0&icon_color=ffb6c1&border_color=ffb6c1&ring_color=ffb6c1&fire_color=ffb6c1&bg_color=0d1117" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=liviasuniga&show_icons=true&theme=transparent&title_color=ffb6c1&text_color=ffd6e0&icon_color=ffb6c1&border_color=ffb6c1&bg_color=0d1117" />
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liviasuniga&layout=compact&theme=transparent&title_color=ffb6c1&text_color=ffd6e0&border_color=ffb6c1&bg_color=0d1117" />
 
@@ -54,22 +72,6 @@
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=liviasuniga&theme=transparent&ring=ffb6c1&fire=ffb6c1&currStreakLabel=ffb6c1&sideLabels=ffd6e0&dates=ffd6e0&stroke=ffb6c1&border=ffb6c1&background=0d1117&sideNums=ffb6c1&currStreakNum=ffb6c1" />
-
-</div>
-
-<br/>
-
----
-
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/liviasuniga/liviasuniga/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/liviasuniga/liviasuniga/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/liviasuniga/liviasuniga/output/github-contribution-grid-snake-dark.svg" />
-</picture>
 
 </div>
 
