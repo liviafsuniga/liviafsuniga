@@ -1,16 +1,84 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**liviafsuniga/liviafsuniga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=17,20,27&height=200&section=header&text=Lívia%20Suniga&fontSize=50&fontColor=ffb6c1&fontAlignY=38&desc=Java%20Developer%20%7C%20Backend%20%7C%20Spring%20Boot&descAlignY=58&descSize=18&descFontColor=ffd6e0&animation=twinkling" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lívia%20Suniga-ffb6c1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e)](https://www.linkedin.com/in/líviasuniga)
+
+</div>
+
+---
+
+<br/>
+
+
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Java-ffb6c1?style=for-the-badge&logo=openjdk&logoColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Spring%20Boot-ffd6e0?style=for-the-badge&logo=springboot&logoColor=1a1a2e" />
+<img src="https://img.shields.io/badge/REST%20API-ffb6c1?style=for-the-badge&logo=fastapi&logoColor=1a1a2e" />
+<img src="https://img.shields.io/badge/OOP-ffd6e0?style=for-the-badge&logo=java&logoColor=1a1a2e" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MySQL-ffb6c1?style=for-the-badge&logo=mysql&logoColor=1a1a2e" />
+<img src="https://img.shields.io/badge/SQL-ffd6e0?style=for-the-badge&logo=postgresql&logoColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Git-ffb6c1?style=for-the-badge&logo=git&logoColor=1a1a2e" />
+<img src="https://img.shields.io/badge/GitHub-ffd6e0?style=for-the-badge&logo=github&logoColor=1a1a2e" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Backend%20Development-ffb6c1?style=for-the-badge&logo=server&logoColor=1a1a2e" />
+
+</div>
+
+<br/>
+
+---
+
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=liviasuniga&show_icons=true&theme=transparent&title_color=ffb6c1&text_color=ffd6e0&icon_color=ffb6c1&border_color=ffb6c1&ring_color=ffb6c1&fire_color=ffb6c1&bg_color=0d1117" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liviasuniga&layout=compact&theme=transparent&title_color=ffb6c1&text_color=ffd6e0&border_color=ffb6c1&bg_color=0d1117" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=liviasuniga&theme=transparent&ring=ffb6c1&fire=ffb6c1&currStreakLabel=ffb6c1&sideLabels=ffd6e0&dates=ffd6e0&stroke=ffb6c1&border=ffb6c1&background=0d1117&sideNums=ffb6c1&currStreakNum=ffb6c1" />
+
+</div>
+
+<br/>
+
+---
+
+
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/liviasuniga/liviasuniga/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/liviasuniga/liviasuniga/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/liviasuniga/liviasuniga/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=17,20,27&height=120&section=footer&fontColor=ffb6c1&animation=twinkling" />
+
+</div>
